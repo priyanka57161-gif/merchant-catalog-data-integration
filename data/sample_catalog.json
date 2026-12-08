@@ -1,0 +1,21 @@
+
+[
+  {
+    "product_id": 201,
+    "product_name": "Orange",
+    "price": 45,
+    "category": "Fruits"
+  },
+  {
+    "product_id": 202,
+    "product_name": "Curd",
+    "price": 35,
+    "category": "Dairy"
+  },
+  {
+    "product_id": 203,
+    "product_name": "Biscuits",
+    "price": 25,
+    "category": "Snacks"
+  }
+]
